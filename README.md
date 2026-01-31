@@ -1,4 +1,5 @@
-#Credit Card Fraud Detection System
+##Credit Card Fraud Detection System
+
 An end-to-end **Machine Learning based Credit Card Fraud Detection System** that identifies fraudulent transactions using classification algorithms.  
 The project includes a **backend (ML + API)** and a **frontend (UI)** for interaction.
 
